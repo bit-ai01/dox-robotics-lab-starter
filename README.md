@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DOX Robotics Lab
 
 Research, engineering experiments, and robotics projects by DOX Robotics.
@@ -43,3 +44,6 @@ docs/
 ## Status
 
 This repository is an evolving engineering laboratory. Projects and experiments may be incomplete while under development.
+=======
+# dox-robotics-lab-starter
+>>>>>>> d1be9a58970617730e8f990b1b29ca63fca6ebb7
